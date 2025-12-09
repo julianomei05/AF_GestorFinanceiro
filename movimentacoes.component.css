@@ -1,0 +1,22 @@
+section {
+  margin-bottom: 1.5rem;
+}
+
+form div {
+  margin-bottom: 0.5rem;
+}
+
+.entrada {
+  background-color: #e6ffed; 
+}
+
+.saida {
+  background-color: #ffe6e6; 
+}
+
+li {
+  padding: 0.4rem;
+  margin-bottom: 0.3rem;
+  list-style: none;
+  border-radius: 4px;
+}
